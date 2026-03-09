@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nashville on the Coast 2026 — Official Festival Program</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Lora', Georgia, serif;
+  color: #2c1810;
+  background: #1a0f0a;
+  line-height: 1.65;
+  font-size: 15px;
+}
+:root {
+  --gold: #c8a45a;
+  --dark-gold: #a07830;
+  --cream: #f5eed6;
+  --dark-brown: #2c1810;
+  --medium-brown: #5c3a1e;
+  --rust: #8b3a1e;
+}
+
+/* ===== COVER ===== */
+.cover {
+  min-height: 100vh;
+  background: linear-gradient(180deg, rgba(26,15,10,0.55) 0%, rgba(44,24,16,0.75) 50%, rgba(26,15,10,0.88) 100%),
+              url('images/notc_background.png') center/cover;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; padding: 40px 20px; position: relative;
+}
+.cover::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(ellipse at center, rgba(200,164,90,0.12) 0%, transparent 70%);
+  pointer-events: none;
+}
+.cover-logo { margin-bottom: 15px; position: relative; z-index: 1; }
+.cover-logo img { max-width: 480px; width: 85vw; height: auto; filter: drop-shadow(2px 2px 12px rgba(0,0,0,0.7)); }
+.cover .sub {
+  font-family: 'Oswald', sans-serif; font-size: clamp(1rem, 2.5vw, 1.4rem);
+  font-weight: 300; color: var(--cream); letter-spacing: 0.3em; text-transform: uppercase; margin-bottom: 20px; position: relative; z-index: 1;
+}
+.cover .dates {
+  font-family: 'Oswald', sans-serif; font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 600; color: #fff; letter-spacing: 0.15em; margin-bottom: 6px; position: relative; z-index: 1;
+}
+.cover .tagline { font-family: 'Lora', serif; font-style: italic; font-size: 1.05rem; color: var(--gold); margin-bottom: 20px; position: relative; z-index: 1; }
+.cover .badge {
+  display: inline-block; border: 2px solid var(--gold); padding: 8px 24px;
+  font-family: 'Oswald', sans-serif; font-size: 0.9rem; font-weight: 500;
+  color: var(--gold); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 15px; position: relative; z-index: 1;
+}
+.cover .benefit { font-family: 'Lora', serif; color: var(--cream); font-size: 0.95rem; position: relative; z-index: 1; }
+.cover .benefit strong { color: var(--gold); }
+.cover .free {
+  display: inline-block; background: var(--rust); color: #fff;
+  font-family: 'Oswald', sans-serif; font-weight: 600; font-size: 1rem;
+  padding: 7px 22px; letter-spacing: 0.15em; text-transform: uppercase; margin-top: 10px; border-radius: 3px; position: relative; z-index: 1;
+}
+
+/* ===== NAV ===== */
+.nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(26,15,10,0.95); backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(200,164,90,0.3);
+  padding: 8px 15px; display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;
+}
+.nav a {
+  font-family: 'Oswald', sans-serif; font-size: 0.75rem; font-weight: 400;
+  color: var(--gold); text-decoration: none; letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 4px 8px; transition: color 0.3s;
+}
+.nav a:hover { color: #fff; }
+
+/* ===== SECTIONS ===== */
+.sec { max-width: 900px; margin: 0 auto; padding: 45px 25px; }
+.sec-dark { background: var(--dark-brown); color: var(--cream); }
+.sec-cream { background: var(--cream); color: var(--dark-brown); }
+.sec-parchment { background: linear-gradient(135deg, #f5eed6 0%, #e8dbb8 100%); color: var(--dark-brown); }
+.sec-wood {
+  background: linear-gradient(180deg, rgba(44,24,16,0.92) 0%, rgba(26,15,10,0.95) 100%),
+              url('images/wood_bg.jpg') center/cover fixed;
+  color: var(--cream);
+}
+.sec-title {
+  font-family: 'Playfair Display', serif; font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+  font-weight: 900; color: var(--gold); text-align: center; margin-bottom: 6px;
+}
+.sec-dark .sec-title { color: var(--gold); }
+.sec-cream .sec-title, .sec-parchment .sec-title { color: var(--dark-brown); }
+.sec-divider { width: 60px; height: 3px; background: var(--gold); margin: 0 auto 25px; }
+.sec-cream .sec-divider, .sec-parchment .sec-divider { background: var(--dark-gold); }
+
+/* ===== WELCOME + HONOR FLIGHT (combined, one page) ===== */
+.welcome-wrap { max-width: 720px; margin: 0 auto; }
+.welcome-top { display: flex; gap: 20px; align-items: flex-start; margin-bottom: 15px; }
+.welcome-photo { flex: 0 0 110px; }
+.welcome-photo img { width: 110px; height: 130px; object-fit: cover; border: 2px solid var(--gold); box-shadow: 2px 2px 8px rgba(0,0,0,0.4); }
+.welcome-photo .caption { font-family: 'Oswald', sans-serif; font-size: 0.65rem; color: var(--dark-gold); text-align: center; margin-top: 4px; letter-spacing: 0.05em; }
+.welcome-text { flex: 1; font-size: 0.88rem; line-height: 1.7; }
+.welcome-text p { margin-bottom: 0.7em; }
+.welcome-sig { text-align: right; margin-top: 8px; font-style: italic; font-size: 0.88rem; }
+.welcome-sig strong { display: block; font-style: normal; font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--gold); }
+.welcome-sig span { font-size: 0.8rem; color: var(--dark-gold); }
+
+.hf-inline {
+  margin-top: 20px; padding: 18px 22px;
+  border: 2px solid var(--gold); background: rgba(200,164,90,0.08); text-align: center;
+}
+.hf-inline h3 {
+  font-family: 'Oswald', sans-serif; font-size: 1rem; color: var(--gold);
+  letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 8px;
+}
+.hf-inline p { font-size: 0.85rem; line-height: 1.65; }
+
+/* ===== BMI ===== */
+.bmi { max-width: 680px; margin: 0 auto; text-align: center; }
+.bmi-logo { margin-bottom: 16px; }
+.bmi-logo img { max-width: 200px; height: auto; }
+.bmi p { font-size: 0.92rem; line-height: 1.7; margin-bottom: 0.7em; }
+
+/* ===== FEATURED ARTISTS ===== */
+.featured {
+  display: flex; gap: 20px; align-items: flex-start;
+  margin-bottom: 30px; padding: 18px; background: rgba(200,164,90,0.06);
+  border-left: 4px solid var(--gold);
+}
+.featured:nth-child(even) { flex-direction: row-reverse; border-left: none; border-right: 4px solid var(--gold); }
+.featured-photo { flex: 0 0 160px; }
+.featured-photo img {
+  width: 160px; height: 200px; object-fit: cover;
+  border: 2px solid var(--gold); box-shadow: 3px 3px 12px rgba(0,0,0,0.4);
+}
+.featured-info h3 {
+  font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 900; color: var(--gold); margin-bottom: 2px;
+}
+.featured-info .ig { font-family: 'Oswald', sans-serif; font-size: 0.78rem; color: var(--dark-gold); letter-spacing: 0.05em; margin-bottom: 8px; }
+.featured-info p { font-size: 0.88rem; line-height: 1.65; margin-bottom: 6px; }
+.featured-sched {
+  font-family: 'Oswald', sans-serif; font-size: 0.78rem; color: var(--gold);
+  letter-spacing: 0.1em; text-transform: uppercase; margin-top: 6px; padding-top: 6px;
+  border-top: 1px solid rgba(200,164,90,0.3);
+}
+
+/* ===== SCHEDULE ===== */
+.sched-day { margin-bottom: 30px; }
+.sched-day-hdr {
+  font-family: 'Oswald', sans-serif; font-size: 1.2rem; font-weight: 600;
+  color: var(--gold); text-transform: uppercase; letter-spacing: 0.15em;
+  padding-bottom: 6px; border-bottom: 2px solid var(--gold); margin-bottom: 12px;
+}
+.sched-venue { margin-bottom: 15px; padding-left: 15px; border-left: 3px solid rgba(200,164,90,0.3); }
+.sched-venue h4 { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--cream); margin-bottom: 3px; }
+.sec-parchment .sched-venue h4 { color: var(--dark-brown); }
+.sched-time { font-family: 'Oswald', sans-serif; font-size: 0.82rem; color: var(--gold); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 3px; }
+.sched-artists { font-size: 0.88rem; color: rgba(245,238,214,0.85); }
+.sec-parchment .sched-artists { color: var(--medium-brown); }
+
+/* ===== ARTIST ROWS ===== */
+.artist-row {
+  display: flex; gap: 15px; align-items: flex-start;
+  padding: 10px 0; border-bottom: 1px solid rgba(200,164,90,0.12);
+}
+.artist-row:last-child { border-bottom: none; }
+.artist-row img {
+  flex: 0 0 68px; width: 68px; height: 68px; object-fit: cover; object-position: top center;
+  border-radius: 50%; border: 2px solid var(--gold);
+}
+.artist-row-info { flex: 1; min-width: 0; }
+.artist-row-info h4 {
+  font-family: 'Playfair Display', serif; font-size: 0.98rem; font-weight: 700; color: var(--gold); margin-bottom: 1px;
+}
+.sec-parchment .artist-row-info h4 { color: var(--dark-brown); }
+.artist-row-info .ig { font-family: 'Oswald', sans-serif; font-size: 0.68rem; color: var(--dark-gold); letter-spacing: 0.04em; margin-bottom: 3px; }
+.artist-row-info p { font-size: 0.8rem; line-height: 1.5; color: rgba(245,238,214,0.8); }
+.sec-parchment .artist-row-info p { color: var(--medium-brown); }
+
+.day-label {
+  font-family: 'Oswald', sans-serif; color: var(--gold); text-transform: uppercase;
+  letter-spacing: 0.15em; font-size: 1.05rem; margin: 30px 0 12px; padding-bottom: 5px;
+  border-bottom: 1px solid rgba(200,164,90,0.25);
+}
+.day-label:first-of-type { margin-top: 0; }
+
+/* ===== VENUES ===== */
+.venue-list { max-width: 750px; margin: 0 auto; }
+.venue-card { display: flex; gap: 18px; align-items: center; padding: 18px 15px; border-bottom: 1px solid rgba(200,164,90,0.15); }
+.venue-card:last-child { border-bottom: none; }
+.venue-logo { flex: 0 0 90px; text-align: center; }
+.venue-logo img { max-width: 90px; max-height: 70px; object-fit: contain; }
+.venue-info { flex: 1; }
+.venue-info h4 { font-family: 'Playfair Display', serif; font-size: 1.05rem; color: var(--dark-brown); margin-bottom: 2px; }
+.venue-info .venue-addr { font-size: 0.82rem; color: var(--medium-brown); margin-bottom: 2px; }
+.venue-info .venue-addr a { color: var(--dark-gold); text-decoration: none; }
+.venue-info .venue-addr a:hover { text-decoration: underline; }
+.venue-info .venue-ig { font-family: 'Oswald', sans-serif; font-size: 0.75rem; color: var(--dark-gold); letter-spacing: 0.04em; }
+.venue-info .venue-day { font-family: 'Oswald', sans-serif; font-size: 0.72rem; color: var(--rust); letter-spacing: 0.1em; text-transform: uppercase; margin-top: 3px; }
+.venue-reserve { font-size: 0.78rem; font-style: italic; color: var(--medium-brown); margin-top: 3px; }
+
+/* ===== SPONSORS ===== */
+.sp-tier { margin-bottom: 25px; text-align: center; }
+.sp-tier h3 {
+  font-family: 'Oswald', sans-serif; font-size: 1rem; color: var(--gold);
+  letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 10px;
+}
+.sp-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.sp-item {
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(200,164,90,0.2);
+  padding: 10px 14px; min-width: 160px; max-width: 210px; text-align: center;
+}
+.sp-item h5 { font-family: 'Oswald', sans-serif; font-size: 0.85rem; font-weight: 500; color: var(--gold); margin-bottom: 2px; }
+.sp-item p { font-size: 0.72rem; color: rgba(245,238,214,0.6); line-height: 1.4; }
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #0d0705; color: rgba(245,238,214,0.5); text-align: center; padding: 25px 20px; font-size: 0.78rem;
+}
+.footer a { color: var(--gold); text-decoration: none; }
+.footer .social { font-family: 'Oswald', sans-serif; font-size: 0.9rem; color: var(--gold); letter-spacing: 0.1em; margin-bottom: 6px; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .featured, .featured:nth-child(even) { flex-direction: column; border-left: 4px solid var(--gold); border-right: none; }
+  .featured-photo { flex: none; }
+  .featured-photo img { width: 130px; height: 160px; }
+  .welcome-top { flex-direction: column; align-items: center; text-align: center; }
+  .sec { padding: 30px 16px; }
+}
+@media print {
+  body { background: #fff; color: #000; }
+  .cover { min-height: auto; padding: 40px 20px; background: #2c1810 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sec { padding: 20px 16px; page-break-inside: avoid; }
+  .featured { page-break-inside: avoid; }
+  .nav { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="cover-logo"><img src="images/notc_2026_logo_white.png" alt="Nashville on the Coast 2026"></div>
+  <p class="sub">Official Festival Program</p>
+  <p class="dates">March 11 &ndash; 15, 2026</p>
+  <p class="tagline">Nashville-Style Singer-Songwriter Rounds on the California Coast</p>
+  <p class="benefit">All proceeds benefit <strong>Honor Flight Southland</strong><br>Honoring America's Veterans</p>
+  <div class="free">Free to Attend</div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="#welcome">Welcome</a>
+  <a href="#bmi">BMI</a>
+  <a href="#featured">Featured</a>
+  <a href="#hosts">Hosts</a>
+  <a href="#schedule">Schedule</a>
+  <a href="#artists">Artists</a>
+  <a href="#venues">Venues</a>
+  <a href="#sponsors">Sponsors</a>
+</nav>
+
+<!-- WELCOME + HONOR FLIGHT (combined into one section) -->
+<div id="welcome" class="sec-dark">
+  <div class="sec">
+    <h2 class="sec-title">Welcome to Nashville on the Coast</h2>
+    <div class="sec-divider"></div>
+    <div class="welcome-wrap">
+      <div class="welcome-top">
+        <div class="welcome-photo">
+          <img src="images/daren_deleon.jpg" alt="Daren DeLeon">
+          <div class="caption">Daren DeLeon</div>
+        </div>
+        <div class="welcome-text">
+          <p>Dear Friends, Music Lovers, and Patriots,</p>
+          <p>Welcome to the 2026 Nashville on the Coast festival! It is with immense pride that I invite you to experience five incredible days of live music, storytelling, and community right here on the California coast.</p>
+          <p>When I first envisioned this festival, I wanted to bring the magic of Nashville's legendary songwriter rounds&mdash;intimate, acoustic performances where the stories behind the songs take center stage&mdash;to our beautiful coastal communities. We have gathered an extraordinary lineup of artists who represent the very best of country, Americana, and roots music.</p>
+          <p>But this festival is about more than great music. For over a decade, I have been dedicated to serving our nation's veterans, and all proceeds from this year's festival benefit Honor Flight Southland. Thank you to our sponsors, our host venues, and most of all, thank you for keeping live music thriving in our community and honoring our veterans.</p>
+          <div class="welcome-sig">
+            Enjoy the music!<br>
+            <strong>Daren DeLeon</strong>
+            <span>Founder, Nashville on the Coast</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hf-inline">
+        <h3>All Proceeds Benefit Honor Flight Southland</h3>
+        <p>Honor Flight Southland is a 501(c)(3) non-profit, 100% volunteer organization that transports Los Angeles, San Bernardino, and Orange County veterans&mdash;with priority given to WWII, Korean War, and Vietnam veterans&mdash;to their memorials in Washington, D.C., at absolutely no cost to them. By attending Nashville on the Coast, you are helping give these heroes the day of honor they so deeply deserve.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BMI -->
+<div id="bmi" class="sec-wood">
+  <div class="sec">
+    <h2 class="sec-title">Proudly Sponsored by BMI</h2>
+    <div class="sec-divider"></div>
+    <div class="bmi">
+      <div class="bmi-logo"><img src="images/bmi_logo.png" alt="BMI"></div>
+      <p><strong>Broadcast Music, Inc. (BMI)</strong> is the world's leading performing rights organization and the most influential sponsor of Nashville on the Coast. Founded in 1939, BMI represents the public performance rights in over <strong>22.4 million musical works</strong> created and owned by more than <strong>1.4 million songwriters, composers, and music publishers</strong>.</p>
+      <p>BMI ensures that songwriters receive fair compensation when their work is performed publicly&mdash;whether on the radio, in a venue, on a streaming platform, or at a festival like this one. Their commitment to supporting music creators through programs like Spark, songwriter workshops, and industry mentorship makes them an indispensable pillar of the music community. Several of our featured artists are proud BMI songwriters, and we are honored to have BMI's support in bringing Nashville-caliber songwriting to the California coast.</p>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURED ARTISTS -->
+<div id="featured" class="sec-dark">
+  <div class="sec">
+    <h2 class="sec-title">Featured Artists</h2>
+    <div class="sec-divider"></div>
+
+    <div class="featured">
+      <div class="featured-photo"><img src="images/lance_carpenter.jpg" alt="Lance Carpenter"></div>
+      <div class="featured-info">
+        <h3>Lance Carpenter</h3>
+        <div class="ig">@lancecarpenter</div>
+        <p>Lance Carpenter is a platinum-selling, #1 hit songwriter and recording artist from Ozark, Arkansas. After teaching himself guitar in college, Carpenter moved to Nashville where he was signed to Showdog Nashville, Toby Keith's own label, and co-wrote "Love Me Like You Mean It," the No. 1 hit recorded by Kelsea Ballerini. His songs have been recorded by Toby Keith, Tyler Farr, and Dylan Scott. A proud BMI songwriter, Carpenter also mentors the next generation through his Music Row Coach program.</p>
+        <div class="featured-sched">Wed 7:30 PM &mdash; The Gaslamp, Long Beach</div>
+      </div>
+    </div>
+
+    <div class="featured">
+      <div class="featured-photo"><img src="images/brennley_brown.jpg" alt="Brennley Brown"></div>
+      <div class="featured-info">
+        <h3>Brennley Brown</h3>
+        <div class="ig">@brennleybrown</div>
+        <p>Brennley Brown's musical story begins on her family's ranch in Apple Valley, California. By age fourteen, she captured the nation's attention as a finalist on Season 12 of NBC's <em>The Voice</em>, earning spots on both Team Blake Shelton and Team Gwen Stefani. She became the first contestant of Season 12 to receive an iTunes multiplier and performed alongside Rascal Flatts during the finale. Since then, Brown has made her Grand Ole Opry debut, released multiple singles, and built a devoted following with her authentic country sound.</p>
+        <div class="featured-sched">Wed 7:30 PM &mdash; The Gaslamp, Long Beach</div>
+      </div>
+    </div>
+
+    <div class="featured">
+      <div class="featured-photo"><img src="images/dani_rose.jpg" alt="Dani Rose"></div>
+      <div class="featured-info">
+        <h3>Dani Rose</h3>
+        <div class="ig">@danirose</div>
+        <p>Nashville-based Dani Rose is an independent force in country music. Her viral hit "Got It From My Mama" accumulated over a billion views on TikTok, and she later released a bilingual version with Chiquis. Her music has been featured on <em>Yellowstone</em>, <em>Landman</em>, CBS's <em>Fire Country</em>, HBO's <em>True Blood</em>, <em>Nashville</em>, and NFL commercials. She has collaborated with songwriting legend Liz Rose on "Whiskey You're Cold" and continues to prove that you don't need a major label to make a major impact.</p>
+        <div class="featured-sched">Sat 6:30 PM &mdash; The Beach House &bull; Sun 8:00 PM &mdash; Westwood Coast</div>
+      </div>
+    </div>
+
+    <div class="featured">
+      <div class="featured-photo"><img src="images/presley_tennant.jpg" alt="Presley Tennant"></div>
+      <div class="featured-info">
+        <h3>Presley Tennant</h3>
+        <div class="ig">@presleytennant</div>
+        <p>Presley Tennant is a rising country star born and raised in Norco, California&mdash;"Horse Town USA." A finalist on Season 16 of NBC's <em>The Voice</em> on Team Kelly Clarkson, the self-described "Coastal Cowgirl" has since made her Grand Ole Opry debut in 2024 and shared stages with Tim McGraw and Blake Shelton. With over 65,000 followers and a devoted fanbase, her music captures the spirit of a new generation of country&mdash;authentic, bold, and unapologetically her own.</p>
+        <div class="featured-sched">Sun 6:30 PM &mdash; Westwood Coast, Costa Mesa</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- GUEST HOSTS -->
+<div id="hosts" class="sec-wood">
+  <div class="sec">
+    <h2 class="sec-title">Your Guest Hosts</h2>
+    <div class="sec-divider"></div>
+    <p style="text-align:center; max-width:620px; margin:0 auto 25px; font-size:0.92rem;">Keeping the energy high and the music flowing all festival long, our guest hosts bring their own star power to the stage.</p>
+
+    <div class="featured">
+      <div class="featured-photo"><img src="images/tim_hurley.jpg" alt="Tim Hurley"></div>
+      <div class="featured-info">
+        <h3>Tim Hurley</h3>
+        <div class="ig">@timhurleymusic</div>
+        <p>Tim Hurley is a country artist, songwriter, and beloved Southern California radio personality. A veteran of the L.A. country music scene, Hurley hosted mornings on Go Country 105 before joining KFROG 95.1. Beyond the airwaves, he is a talented performer in his own right&mdash;his original music blends heartfelt storytelling with an authentic country sound. Hurley also founded Bogey Fest, a charity golf and music event supporting veterans' causes. He brings his passion for country music and community to Nashville on the Coast as our Wednesday night host.</p>
+        <div class="featured-sched">Guest Host &mdash; Wednesday, March 11 &bull; The Gaslamp</div>
+      </div>
+    </div>
+
+    <div class="featured">
+      <div class="featured-photo"><img src="images/dave_bernal.jpg" alt="Dave Bernal"></div>
+      <div class="featured-info">
+        <h3>Dave Bernal</h3>
+        <div class="ig">@justdaveband</div>
+        <p>Dave Bernal, known as "Just Dave," is a hard-working country singer, bandleader, and session harmonica player from the San Fernando Valley. Leading the Just Dave Band on a 200-shows-a-year schedule, he has performed on <em>American Idol</em> and <em>The Bachelor</em>, played harmonica on Netflix's <em>Arcane</em>, <em>Ted</em> the series, and the film <em>80 for Brady</em>, and serves as a Supervising Music Producer for TV shows including <em>Don't Forget the Lyrics</em> and <em>Beat Shazam</em>. He also hosts <em>The California Country Show</em>. Bernal brings California country at its finest to our Saturday lineup.</p>
+        <div class="featured-sched">Guest Host &mdash; Saturday, March 14 &bull; The Beach House</div>
+      </div>
+    </div>
+
+    <div class="featured">
+      <div class="featured-photo"><img src="images/dj_pepper.jpg" alt="DJ Pepper"></div>
+      <div class="featured-info">
+        <h3>Pepper</h3>
+        <div class="ig">@pepper951</div>
+        <p>Born and raised in Riverside, California, Pepper is a Gracie Award&ndash;winning broadcaster and the weekend voice of KFROG 95.1&mdash;Southern California's #1 station for new country. Hosting Saturdays and Sundays from 10 AM to 3 PM, she also serves as KFROG's Traffic Reporter and Public Affairs Director, and hosts the award-winning <em>Spirit of the I.E.</em> show. A lifelong country music fanatic who grew up blasting KFROG in her parents' cars, Pepper brings her infectious energy and deep love of country music to close out Nashville on the Coast on Sunday.</p>
+        <div class="featured-sched">Guest Host &mdash; Sunday, March 15 &bull; Westwood Coast</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- SCHEDULE -->
+<div id="schedule" class="sec-parchment">
+  <div class="sec">
+    <h2 class="sec-title">Festival Schedule</h2>
+    <div class="sec-divider"></div>
+
+    <div class="sched-day">
+      <div class="sched-day-hdr">&#9733; Wednesday, March 11</div>
+      <div class="sched-venue">
+        <h4>The Gaslamp &mdash; Long Beach, CA</h4>
+        <div class="sched-time">6:00 PM</div>
+        <div class="sched-artists">Kaleb Garrett &bull; Michael Jay Hughes &bull; Scott Fleetwood &bull; Cassie B</div>
+        <div class="sched-time" style="margin-top:8px;">7:30 PM</div>
+        <div class="sched-artists">Brennley Brown &bull; Lance Carpenter &bull; Jimmy Mack &bull; Ian Biggs</div>
+      </div>
+    </div>
+
+    <div class="sched-day">
+      <div class="sched-day-hdr">&#9733; Thursday, March 12</div>
+      <div class="sched-venue">
+        <h4>Marni's &mdash; Seal Beach, CA</h4>
+        <div class="sched-time">6:00 PM</div>
+        <div class="sched-artists">Lissa Dee &bull; Sammy Listoe &bull; Chris Merrell</div>
+        <div class="sched-time" style="margin-top:8px;">7:30 PM</div>
+        <div class="sched-artists">Justin McCormick &bull; Steven Cortez &bull; Garzon &bull; Keenan Shepard</div>
+      </div>
+    </div>
+
+    <div class="sched-day">
+      <div class="sched-day-hdr">&#9733; Friday, March 13</div>
+      <div class="sched-venue">
+        <h4>O'Malley's on Main &mdash; Seal Beach, CA</h4>
+        <div class="sched-time">6:00 PM</div>
+        <div class="sched-artists">Kensie Breen &bull; Fletcher Harrington &bull; Stephanie Wittmer</div>
+        <div class="sched-time" style="margin-top:8px;">7:30 PM</div>
+        <div class="sched-artists">Piper Leone &bull; Kaitlyn Weathers &bull; Maddie Logan</div>
+      </div>
+    </div>
+
+    <div class="sched-day">
+      <div class="sched-day-hdr">&#9733; Saturday, March 14</div>
+      <div class="sched-venue">
+        <h4>The Beach House &mdash; Seal Beach, CA</h4>
+        <div class="sched-time">11:00 AM</div>
+        <div class="sched-artists">Kyle LaLone &bull; Briana Lyn &bull; Anna May</div>
+        <div class="sched-time" style="margin-top:8px;">12:30 PM</div>
+        <div class="sched-artists">Steven McClintock &bull; Warren Sellers &bull; Kevin Fisher</div>
+        <div class="sched-time" style="margin-top:8px;">2:00 PM</div>
+        <div class="sched-artists">Katie Miller &bull; Lance Mowdy &bull; Kate Morris</div>
+        <div class="sched-time" style="margin-top:8px;">3:30 PM</div>
+        <div class="sched-artists">Michael Jay Hughes &bull; Scott Fleetwood &bull; Kaleb Garrett</div>
+        <div class="sched-time" style="margin-top:8px;">5:00 PM</div>
+        <div class="sched-artists">Charlie Archer &bull; Steve Cooper &bull; Manuel The Band &bull; Nico Franc</div>
+        <div class="sched-time" style="margin-top:8px;">6:30 PM</div>
+        <div class="sched-artists">Ash Easton &bull; Faith Belle &bull; Dani Rose</div>
+      </div>
+    </div>
+
+    <div class="sched-day">
+      <div class="sched-day-hdr">&#9733; Sunday, March 15</div>
+      <div class="sched-venue">
+        <h4>Westwood Coast &mdash; Costa Mesa, CA</h4>
+        <div class="sched-time">5:00 PM</div>
+        <div class="sched-artists">Ashley Felton &bull; Lola Kristine &bull; Franklin Wall</div>
+        <div class="sched-time" style="margin-top:8px;">6:30 PM</div>
+        <div class="sched-artists">Presley Tennant &bull; Matthew Wayne &bull; Kylie Trout &bull; Daniel Bonte</div>
+        <div class="sched-time" style="margin-top:8px;">8:00 PM</div>
+        <div class="sched-artists">Dani Rose &bull; Jeff Livingstone &bull; JT Harker</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ARTIST BIOS -->
+<div id="artists" class="sec-wood">
+  <div class="sec">
+    <h2 class="sec-title">Meet the Artists</h2>
+    <div class="sec-divider"></div>
+
+    <div class="day-label">Wednesday &mdash; The Gaslamp</div>
+
+    <div class="artist-row">
+      <img src="images/kaleb_garrett.jpg" alt="Kaleb Garrett">
+      <div class="artist-row-info">
+        <h4>Kaleb Garrett</h4>
+        <div class="ig">@kalebgarrettmusic</div>
+        <p>Nashville-based singer-songwriter blending soulful vocals with heartfelt country storytelling. Known for his powerful voice and emotionally driven songs, Garrett is a regular performer in Nashville songwriter rounds and live venues across the country.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/michael_jay_hughes.jpg" alt="Michael Jay Hughes">
+      <div class="artist-row-info">
+        <h4>Michael Jay Hughes</h4>
+        <div class="ig">@michaeljayhughesmusic</div>
+        <p>Nashville country artist whose powerful voice and southern roots bring authenticity to every performance. Originally from Alabama, Hughes blends traditional country influences with modern songwriting and energetic live shows.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/scott_fleetwood.jpg" alt="Scott Fleetwood">
+      <div class="artist-row-info">
+        <h4>Scott Fleetwood</h4>
+        <div class="ig">@scottcfleetwood</div>
+        <p>Known as "The Beach Cowboy," Fleetwood brings a unique blend of California coastal lifestyle and country storytelling to the stage. His laid-back songs celebrate beach towns, sunsets, and the open road while staying rooted in classic country traditions.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/cassie_b.jpg" alt="Cassie B">
+      <div class="artist-row-info">
+        <h4>Cassie B</h4>
+        <div class="ig">@cassiebmusic</div>
+        <p>Dynamic vocalist known for her high-energy stage presence and powerful voice. Based in Southern California, she performs regularly at major venues and festivals and has appeared as part of the San Diego Padres entertainment team at Petco Park.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/jimmy_mack.jpg" alt="Jimmy Mack">
+      <div class="artist-row-info">
+        <h4>Jimmy Mack</h4>
+        <div class="ig">@jimmymack.music</div>
+        <p>Southern California native Jimmy Mack (formerly Jimmy Cormier) is a guitarist, songwriter, and performer currently on tour with Whitey Morgan. Known for electrifying guitar work and engaging performances, Mack brings authentic country grit and road-tested musicianship to every stage.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/ian_biggs.jpg" alt="Ian Biggs">
+      <div class="artist-row-info">
+        <h4>Ian Biggs</h4>
+        <div class="ig">@ianbiggsmusic</div>
+        <p>Singer-songwriter blending pop, rock, and heartfelt storytelling into an emotionally powerful sound. With millions of streams and tours across the country, Biggs has shared stages with major artists while building a loyal fan base.</p>
+      </div>
+    </div>
+
+    <div class="day-label">Thursday &mdash; Marni's</div>
+
+    <div class="artist-row">
+      <img src="images/lissa_dee.jpg" alt="Lissa Dee">
+      <div class="artist-row-info">
+        <h4>Lissa Dee</h4>
+        <div class="ig">@musicbylissa</div>
+        <p>Country artist blending powerful vocals with influences from rock, soul, and modern country. A San Diego Music Award nominee, Dee's music combines emotional storytelling with gritty energy that captivates audiences.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/sammy_listoe.jpg" alt="Sammy Listoe">
+      <div class="artist-row-info">
+        <h4>Sammy Listoe</h4>
+        <div class="ig">@sammylistoe</div>
+        <p>Montana-raised country rocker bringing high-energy performances and heartfelt songwriting to audiences across the country. A firefighter by profession and musician by passion, his songs reflect resilience, faith, and perseverance.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/chris_merrell.jpg" alt="Chris Merrell">
+      <div class="artist-row-info">
+        <h4>Chris Merrell</h4>
+        <div class="ig">@chrismerrellmusic</div>
+        <p>Southern California country artist blending 90s country influences with modern West Coast style. Raised on a horse ranch, his songs reflect the lifestyle and stories of rural California with energetic performances.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/justin_mccormick.jpg" alt="Justin McCormick">
+      <div class="artist-row-info">
+        <h4>Justin McCormick</h4>
+        <div class="ig">@justinmccormickmusic</div>
+        <p>Lead singer of Southern California country band Redneck Rodeo. Known for strong vocals and charismatic stage presence, McCormick leads high-energy shows mixing modern country hits with classic favorites.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/steven_cortez.jpg" alt="Steven Cortez">
+      <div class="artist-row-info">
+        <h4>Steven Cortez</h4>
+        <div class="ig">@scuubbasteve</div>
+        <p>Combines retro country charm with rock-and-roll swagger. Based in Southern California, he performs regularly at venues like Desert 5 Spot in Hollywood and festivals across the region.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/garzon.jpg" alt="Garzon">
+      <div class="artist-row-info">
+        <h4>Garzon</h4>
+        <div class="ig">@adriangarzon_</div>
+        <p>Blends country, folk, and Latin influences into a distinctive sound. His bilingual songwriting and warm acoustic style create music that bridges cultures and connects with diverse audiences.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/keenan_shepard.jpg" alt="Keenan Shepard">
+      <div class="artist-row-info">
+        <h4>Keenan Shepard</h4>
+        <div class="ig">@kshepmusic</div>
+        <p>Nashville-based singer-songwriter delivering rich vocals and heartfelt country storytelling. His music blends traditional influences with modern sounds, creating songs that resonate through authenticity and emotional depth.</p>
+      </div>
+    </div>
+
+    <div class="day-label">Friday &mdash; O'Malley's on Main</div>
+
+    <div class="artist-row">
+      <img src="images/kensie_breen.jpg" alt="Kensie Breen">
+      <div class="artist-row-info">
+        <h4>Kensie Breen</h4>
+        <div class="ig">@kensiebreen</div>
+        <p>Teen country singer-songwriter quickly gaining attention for heartfelt songwriting and natural stage presence. Her songs reflect real-life experiences and emotional storytelling that resonate with audiences of all ages.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/fletcher_harrington.jpg" alt="Fletcher Harrington">
+      <div class="artist-row-info">
+        <h4>Fletcher Harrington</h4>
+        <div class="ig">@lopie1395</div>
+        <p>Southern California songwriter blending Americana, folk, and country influences into reflective and thoughtful music. A longtime performer and founder of the band Cowboy Buddha, Harrington draws from decades of storytelling experience.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/stephanie_wittmer.jpg" alt="Stephanie Wittmer">
+      <div class="artist-row-info">
+        <h4>Stephanie Wittmer</h4>
+        <div class="ig">@stephanieerinwittmer</div>
+        <p>Blends classic country storytelling with modern Americana influences. Originally from the Midwest and now based in Los Angeles, her music captures heartfelt lyrics and warm vocals inspired by traditional country roots.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/piper_leone.jpg" alt="Piper Leone">
+      <div class="artist-row-info">
+        <h4>Piper Leone</h4>
+        <div class="ig">@piperleone</div>
+        <p>Los Angeles-based country singer-songwriter known for witty songwriting and emotionally honest lyrics. Her music blends modern country with sharp storytelling and a touch of humor.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/kaitlyn_weathers.jpg" alt="Kaitlyn Weathers">
+      <div class="artist-row-info">
+        <h4>Kaitlyn Weathers</h4>
+        <div class="ig">@kaitlynweathers</div>
+        <p>Southern California country artist known for her upbeat "Cali-Country" style. She has shared stages with Billy Currington, Rodney Atkins, and Toby Keith while building a reputation for energetic performances.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/maddie_logan.jpg" alt="Maddie Logan">
+      <div class="artist-row-info">
+        <h4>Maddie Logan</h4>
+        <div class="ig">@maddienicolelogan</div>
+        <p>Nashville singer-songwriter bringing soulful vocals and heartfelt storytelling to the stage. Her music blends modern country with pop influences while focusing on authentic lyrics about relationships and personal growth.</p>
+      </div>
+    </div>
+
+    <div class="day-label">Saturday &mdash; The Beach House</div>
+
+    <div class="artist-row">
+      <img src="images/kyle_lalone.jpg" alt="Kyle LaLone">
+      <div class="artist-row-info">
+        <h4>Kyle LaLone</h4>
+        <div class="ig">@kylelalonemusic</div>
+        <p>Berklee-trained singer-songwriter blending Americana, folk, and country influences. His music features thoughtful lyrics, strong guitar work, and cinematic storytelling that has appeared in film and television soundtracks.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/briana_lyn.jpg" alt="Briana Lyn">
+      <div class="artist-row-info">
+        <h4>Briana Lyn</h4>
+        <div class="ig">@brianalynofficial</div>
+        <p>Los Angeles-based country artist known for soulful vocals and emotional songwriting. A Nashville-published songwriter, she has performed at iconic venues like The Hotel Caf&eacute;.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/anna_may.jpg" alt="Anna May">
+      <div class="artist-row-info">
+        <h4>Anna May</h4>
+        <div class="ig">@annamayfolk</div>
+        <p>Singer-songwriter blending atmospheric folk, Americana, and emotional storytelling into a unique sound. Her poetic lyrics and introspective style explore healing, heartbreak, and personal growth.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/steven_mcclintock.jpg" alt="Steven McClintock">
+      <div class="artist-row-info">
+        <h4>Steven McClintock</h4>
+        <div class="ig">@info37records</div>
+        <p>Award-winning songwriter whose songs have been recorded by Tiffany and Andy Williams. His work has sold over 20 million records worldwide and earned multiple industry awards.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/warren_sellers.jpg" alt="Warren Sellers">
+      <div class="artist-row-info">
+        <h4>Warren Sellers</h4>
+        <div class="ig">@journeyofasong</div>
+        <p>Singer-songwriter blending country and Americana influences into reflective acoustic storytelling. His songs focus on faith, life lessons, and the power of music to connect people.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/kevin_fisher.jpg" alt="Kevin Fisher">
+      <div class="artist-row-info">
+        <h4>Kevin Fisher</h4>
+        <div class="ig">&nbsp;</div>
+        <p>Multi-platinum songwriter whose songs have been recorded by Rascal Flatts and Sara Evans. His work has appeared in film and television while his songwriting continues to influence country and pop music.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/katie_miller.jpg" alt="Katie Miller">
+      <div class="artist-row-info">
+        <h4>Katie Miller</h4>
+        <div class="ig">@katiemillersongs</div>
+        <p>Southern California singer-songwriter blending Americana, folk, and pop influences. A multi-instrumentalist who plays guitar, piano, violin, and viola, Miller creates thoughtful songs inspired by life in the American West.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/lance_mowdy.jpg" alt="Lance Mowdy">
+      <div class="artist-row-info">
+        <h4>Lance Mowdy</h4>
+        <div class="ig">@thatbandcalledmowdy</div>
+        <p>Lead singer of That Band Called Mowdy, bringing traditional country storytelling and honky-tonk spirit to every performance. Raised in Oklahoma with strong roots in ranch life and Native American heritage.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/kate_morris.jpg" alt="Kate Morris">
+      <div class="artist-row-info">
+        <h4>Kate Morris</h4>
+        <div class="ig">@katemorrismusic</div>
+        <p>Southern California singer-songwriter known for heartfelt lyrics and expressive vocals. Her music blends country and Americana influences with honest storytelling about relationships, faith, and personal growth.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/charlie_archer.jpg" alt="Charlie Archer">
+      <div class="artist-row-info">
+        <h4>Charlie Archer</h4>
+        <div class="ig">@thecharliearcher</div>
+        <p>Singer-songwriter blending country, folk, and Americana influences. Known for thoughtful lyrics and intimate acoustic performances focused on storytelling and personal reflection.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/steve_cooper.jpg" alt="Steve Cooper">
+      <div class="artist-row-info">
+        <h4>Steve Cooper</h4>
+        <div class="ig">@therealstevencooper</div>
+        <p>Southern California country performer known for energetic live shows and gritty vocals. Performing regularly throughout the West Coast country scene, Cooper blends classic country and Southern rock influences.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/manuel_the_band.jpg" alt="Manuel The Band">
+      <div class="artist-row-info">
+        <h4>Manuel The Band</h4>
+        <div class="ig">@manueltheband</div>
+        <p>Long Beach-based band blending indie rock, pop, and jam-band influences into a dynamic West Coast sound. Led by songwriter Manuel Grajeda, combining layered instrumentation with energetic live performances.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/nico_franc.jpg" alt="Nico Franc">
+      <div class="artist-row-info">
+        <h4>Nico Franc</h4>
+        <div class="ig">@nicofranc</div>
+        <p>Los Angeles singer-songwriter blending indie pop, soul, and acoustic storytelling into a reflective sound. His music explores relationships, self-discovery, and personal growth through honest lyrics.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/ash_easton.jpg" alt="Ash Easton">
+      <div class="artist-row-info">
+        <h4>Ash Easton</h4>
+        <div class="ig">@asheaston.music</div>
+        <p>San Diego-based singer-songwriter blending country, southern rock, and Americana into a bold, soulful sound. Known for powerful vocals and fearless songwriting with high-energy live performances.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/faith_belle.jpg" alt="Faith Belle">
+      <div class="artist-row-info">
+        <h4>Faith Belle</h4>
+        <div class="ig">@faith_belle_music</div>
+        <p>Singer-songwriter blending country, pop, and rock influences into emotionally driven songs. Her powerful vocals and honest storytelling explore themes of resilience, love, and personal growth.</p>
+      </div>
+    </div>
+
+    <div class="day-label">Sunday &mdash; Westwood Coast</div>
+
+    <div class="artist-row">
+      <img src="images/ashley_felton_color.jpg" alt="Ashley Felton">
+      <div class="artist-row-info">
+        <h4>Ashley Felton</h4>
+        <div class="ig">@ashley.felton.music</div>
+        <p>Rising Southern California country artist blending the spirit of 90s country with modern production. Has performed hundreds of shows and shared stages with Clay Walker and Joe Nichols.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/lola_kristine.jpg" alt="Lola Kristine">
+      <div class="artist-row-info">
+        <h4>Lola Kristine</h4>
+        <div class="ig">@musicoflola</div>
+        <p>Laguna Beach-based singer and pianist combining jazz, blues, and singer-songwriter influences into a soulful sound. Known for powerful vocals and expressive piano performances.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/franklin_wall.jpg" alt="Franklin Wall">
+      <div class="artist-row-info">
+        <h4>Franklin Wall</h4>
+        <div class="ig">@franklinwallmusic</div>
+        <p>Southern California country duo featuring singer Stephanie Wall and guitarist Dan Franklin. Their music blends classic country influences with modern harmonies and strong guitar work.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/matthew_wayne.jpg" alt="Matthew Wayne">
+      <div class="artist-row-info">
+        <h4>Matthew Wayne</h4>
+        <div class="ig">@matthewwayne</div>
+        <p>Southern California country singer-songwriter known for energetic performances and authentic storytelling. His music blends traditional country themes with modern influences.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/kylie_trout.jpg" alt="Kylie Trout">
+      <div class="artist-row-info">
+        <h4>Kylie Trout</h4>
+        <div class="ig">@thekylietrout</div>
+        <p>Brings a bright "Cali-Country" sound blending pop energy with country storytelling. Her music captures youthful optimism and modern country style with a growing audience across streaming platforms.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/daniel_bonte.jpg" alt="Daniel Bonte">
+      <div class="artist-row-info">
+        <h4>Daniel Bonte</h4>
+        <div class="ig">@the_bonafide</div>
+        <p>Fronts Daniel Bonte &amp; The Bona Fide, delivering high-energy country rock across the West Coast. Known for powerful vocals and dynamic stage presence, sharing stages with major country artists.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/jeff_livingstone.jpg" alt="Jeff Livingstone">
+      <div class="artist-row-info">
+        <h4>Jeff Livingstone</h4>
+        <div class="ig">@jefflivingstonemusic</div>
+        <p>Southern California singer-songwriter and guitarist blending country, blues, and Americana influences. Known for soulful vocals and expressive guitar work with authentic roots-driven storytelling.</p>
+      </div>
+    </div>
+
+    <div class="artist-row">
+      <img src="images/jt_harker.jpg" alt="JT Harker">
+      <div class="artist-row-info">
+        <h4>JT Harker</h4>
+        <div class="ig">@jtharker</div>
+        <p>High-energy country performer and staple of the West Coast country scene. With appearances at Stagecoach and performances alongside Jake Owen and Rodney Atkins, Harker brings modern honky-tonk spirit to every show.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- VENUES -->
+<div id="venues" class="sec-parchment">
+  <div class="sec">
+    <h2 class="sec-title">Our Host Venues</h2>
+    <div class="sec-divider"></div>
+    <p style="text-align:center; max-width:620px; margin:0 auto 20px; font-size:0.9rem;">We are grateful for the partnership of these fantastic local venues in keeping live music thriving in our community. We encourage you to make reservations in advance to guarantee your seat.</p>
+    <div class="venue-list">
+
+      <div class="venue-card">
+        <div class="venue-logo"><img src="images/venue_gaslamp.png" alt="The Gaslamp"></div>
+        <div class="venue-info">
+          <h4>The Gaslamp</h4>
+          <div class="venue-addr"><a href="https://maps.google.com/?q=6251+E+Pacific+Coast+Hwy+Long+Beach+CA+90803" target="_blank">6251 E Pacific Coast Hwy, Long Beach, CA 90803</a></div>
+          <div class="venue-ig">@gaslamplbc &bull; (562) 596-4718</div>
+          <div class="venue-day">Wednesday, March 11</div>
+          <div class="venue-reserve">Reservations recommended &mdash; call or visit gaslamplongbeach.com</div>
+        </div>
+      </div>
+
+      <div class="venue-card">
+        <div class="venue-logo"><img src="images/venue_marnis.png" alt="Marni's"></div>
+        <div class="venue-info">
+          <h4>Marni's</h4>
+          <div class="venue-addr"><a href="https://maps.google.com/?q=620+Pacific+Coast+Hwy+Seal+Beach+CA+90740" target="_blank">620 Pacific Coast Hwy, Seal Beach, CA 90740</a></div>
+          <div class="venue-ig">@marnis_oc &bull; (562) 594-3800</div>
+          <div class="venue-day">Thursday, March 12</div>
+          <div class="venue-reserve">Reservations recommended &mdash; call or visit marnisoc.com</div>
+        </div>
+      </div>
+
+      <div class="venue-card">
+        <div class="venue-logo"><img src="images/venue_omalleys.png" alt="O'Malley's on Main"></div>
+        <div class="venue-info">
+          <h4>O'Malley's on Main</h4>
+          <div class="venue-addr"><a href="https://maps.google.com/?q=140+Main+St+Seal+Beach+CA+90740" target="_blank">140 Main St, Seal Beach, CA 90740</a></div>
+          <div class="venue-ig">@omalleys_sealbeach &bull; (562) 430-0631</div>
+          <div class="venue-day">Friday, March 13</div>
+          <div class="venue-reserve">Reservations recommended &mdash; call or visit omalleyssealbeach.com</div>
+        </div>
+      </div>
+
+      <div class="venue-card">
+        <div class="venue-logo"><img src="images/venue_beachhouse.png" alt="The Beach House"></div>
+        <div class="venue-info">
+          <h4>The Beach House</h4>
+          <div class="venue-addr"><a href="https://maps.google.com/?q=15+1st+St+Seal+Beach+CA+90740" target="_blank">15 1st St, Seal Beach, CA 90740</a></div>
+          <div class="venue-ig">@beachhousesb &bull; (562) 240-5444</div>
+          <div class="venue-day">Saturday, March 14</div>
+          <div class="venue-reserve">Reservations recommended &mdash; visit <a href="https://www.beachhousesb.com/" target="_blank" style="color:var(--dark-gold);">beachhousesb.com</a></div>
+        </div>
+      </div>
+
+      <div class="venue-card">
+        <div class="venue-logo"><img src="images/venue_westwood.png" alt="Westwood Coast"></div>
+        <div class="venue-info">
+          <h4>Westwood Coast</h4>
+          <div class="venue-addr"><a href="https://maps.google.com/?q=1870+Harbor+Blvd+Costa+Mesa+CA+92627" target="_blank">1870 Harbor Blvd, Costa Mesa, CA 92627</a></div>
+          <div class="venue-ig">@westwoodcoastoc &bull; (949) 200-9951</div>
+          <div class="venue-day">Sunday, March 15</div>
+          <div class="venue-reserve">Reservations recommended &mdash; visit <a href="https://www.westwoodcoast.com/" target="_blank" style="color:var(--dark-gold);">westwoodcoast.com</a></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- SPONSORS -->
+<div id="sponsors" class="sec-wood">
+  <div class="sec">
+    <h2 class="sec-title">Thank You to Our Sponsors</h2>
+    <div class="sec-divider"></div>
+    <p style="text-align:center; max-width:620px; margin:0 auto 25px; font-size:0.9rem;">This event is free to attend, and we are so appreciative of the organizations that step up to keep live music thriving in our community. Please support the businesses that support our festival.</p>
+
+    <div class="sp-tier">
+      <h3>Proud Sponsor</h3>
+      <div class="sp-grid">
+        <div class="sp-item" style="min-width:280px;">
+          <h5 style="font-size:1.3rem;">BMI</h5>
+          <p>Broadcast Music, Inc. &mdash; The world's leading performing rights organization, advocating for the value of music and representing over 1.4 million songwriters.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sp-tier">
+      <h3>Media Partner</h3>
+      <div class="sp-grid">
+        <div class="sp-item" style="min-width:260px;">
+          <h5>KFROG 95.1</h5>
+          <p>Southern California's premier country radio station, keeping the spirit of country music alive across the Southland.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sp-tier">
+      <h3>Community Sponsors</h3>
+      <div class="sp-grid">
+        <div class="sp-item"><h5>RTI Insurance</h5><p>Trusted insurance solutions for our community.</p></div>
+        <div class="sp-item"><h5>Minuteman Transportation</h5><p>Reliable and efficient transportation services.</p></div>
+        <div class="sp-item"><h5>Seal Beach Chamber of Commerce</h5><p>Championing local businesses in Seal Beach.</p></div>
+        <div class="sp-item"><h5>Alamitos Eyecare</h5><p>Exceptional vision care for our community.</p></div>
+        <div class="sp-item"><h5>Seal Beach Lions</h5><p>Serving through volunteerism and charity.</p></div>
+        <div class="sp-item"><h5>The Sun Newspaper</h5><p>Your trusted source for local Seal Beach news.</p></div>
+        <div class="sp-item"><h5>Beach City Realty</h5><p>Helping families find their dream coastal homes.</p></div>
+        <div class="sp-item"><h5>JST Investment Consulting</h5><p>Expert financial guidance and investment strategies.</p></div>
+        <div class="sp-item"><h5>Los Alamitos Chamber of Commerce</h5><p>Supporting business growth in Los Alamitos.</p></div>
+        <div class="sp-item"><h5>Baytown Realty</h5><p>Local experts in coastal real estate.</p></div>
+        <div class="sp-item"><h5>The Pacific Inn</h5><p>Welcoming accommodations in Seal Beach, CA.</p></div>
+        <div class="sp-item"><h5>Nicki Albright &mdash; AFLAC</h5><p>Supplemental insurance to protect what matters.</p></div>
+        <div class="sp-item"><h5>Hannah Cochran &mdash; Nadel</h5><p>Innovative branded merchandise solutions.</p></div>
+        <div class="sp-item"><h5>CT Sound &amp; Lighting</h5><p>Top-tier audio and visual production.</p></div>
+        <div class="sp-item"><h5>BCT Entertainment</h5><p>Professional event production services.</p></div>
+        <div class="sp-item"><h5>Behind the Orange Curtain</h5><p>Celebrating Orange County culture and events.</p></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="social">@nashvilleonthecoast</div>
+  <p style="margin-bottom:5px;"><a href="https://www.nashvilleonthecoast.com">www.nashvilleonthecoast.com</a></p>
+  <p>All proceeds benefit Honor Flight Southland &bull; Free to Attend</p>
+  <p style="margin-top:10px;">&copy; 2026 Nashville on the Coast. All rights reserved.</p>
+</div>
+
+</body>
+</html>
